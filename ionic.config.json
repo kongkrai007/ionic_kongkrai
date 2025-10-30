@@ -1,0 +1,7 @@
+{
+  "name": "KongApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
